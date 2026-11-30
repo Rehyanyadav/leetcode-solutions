@@ -51,8 +51,8 @@ Output: 564908303
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 7.8 MB (beats 79.42%)  
-**Submitted:** 2026-11-30T09:52:08.604Z  
+**Memory:** 8 MB (beats 22.36%)  
+**Submitted:** 2026-11-30T09:52:12.752Z  
 
 ```cpp
 class Solution {
