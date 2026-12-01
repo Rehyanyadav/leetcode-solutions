@@ -36,13 +36,15 @@ Output: ["()"]
 
 **Language:** C++  
 **Runtime:** 4 ms (beats 40.31%)  
-**Memory:** 12.9 MB (beats 87.46%)  
-**Submitted:** 2026-12-01T10:37:08.085Z  
+**Memory:** 13.1 MB (beats 76.98%)  
+**Submitted:** 2026-12-01T10:37:38.736Z  
 
 ```cpp
 class Solution {
 private:
     void solve(int openCnt, int closeCnt, int n, string& curr, vector<string>& ans) {
+        // Base case: full string of length 2 * n formed
+
         if ((int)curr.size() == 2 * n) {
             ans.push_back(curr);
             return;
