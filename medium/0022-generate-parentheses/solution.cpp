@@ -1,6 +1,8 @@
 class Solution {
 private:
     void solve(int openCnt, int closeCnt, int n, string& curr, vector<string>& ans) {
+        // Base case: full string of length 2 * n formed
+
         if ((int)curr.size() == 2 * n) {
             ans.push_back(curr);
             return;
