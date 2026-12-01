@@ -35,9 +35,9 @@ Output: ["()"]
 ## Solution
 
 **Language:** C++  
-**Runtime:** 4 ms (beats 40.31%)  
-**Memory:** 13.1 MB (beats 76.98%)  
-**Submitted:** 2026-12-01T10:37:38.736Z  
+**Runtime:** 2 ms (beats 81.97%)  
+**Memory:** 13.2 MB (beats 76.98%)  
+**Submitted:** 2026-12-01T10:37:45.799Z  
 
 ```cpp
 class Solution {
