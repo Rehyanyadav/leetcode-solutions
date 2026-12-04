@@ -15,7 +15,7 @@ public:
 
         while (dvd >= dvs) {
             int shift = 0;
-            // Find largest power of 2 multiple of dvs that fits inside dvd
+
             while ((dvs << (shift + 1)) <= dvd) {
                 shift++;
             }
