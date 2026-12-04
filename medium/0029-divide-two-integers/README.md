@@ -45,8 +45,8 @@ Explanation: 7/-3 = -2.33333.. which is truncated to -2.
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 8.6 MB (beats 63.18%)  
-**Submitted:** 2026-12-04T07:50:36.802Z  
+**Memory:** 8.7 MB (beats 33.42%)  
+**Submitted:** 2026-12-04T07:50:42.173Z  
 
 ```cpp
 class Solution {
@@ -66,7 +66,7 @@ public:
 
         while (dvd >= dvs) {
             int shift = 0;
-            // Find largest power of 2 multiple of dvs that fits inside dvd
+
             while ((dvs << (shift + 1)) <= dvd) {
                 shift++;
             }
