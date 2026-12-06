@@ -55,8 +55,8 @@ myQueue.empty(); // return false
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 10.1 MB (beats 22.81%)  
-**Submitted:** 2026-12-06T10:13:12.944Z  
+**Memory:** 10 MB (beats 57.72%)  
+**Submitted:** 2026-12-06T10:13:20.733Z  
 
 ```cpp
 
