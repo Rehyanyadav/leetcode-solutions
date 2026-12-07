@@ -57,8 +57,8 @@ C++
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 8.8 MB (beats 71.36%)  
-**Submitted:** 2026-12-07T07:42:33.811Z  
+**Memory:** 8.7 MB (beats 91.07%)  
+**Submitted:** 2026-12-07T07:42:42.137Z  
 
 ```cpp
 class Solution {
@@ -67,11 +67,9 @@ public:
         stack<char> st;
 
         for (char ch : s) {
-            // Push opening brackets onto the stack
             if (ch == '(' || ch == '{' || ch == '[') {
                 st.push(ch);
             } else {
-                // Closing bracket with no matching opener
                 if (st.empty()) {
                     return false;
                 }
