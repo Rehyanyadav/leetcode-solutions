@@ -4,11 +4,9 @@ public:
         stack<char> st;
 
         for (char ch : s) {
-            // Push opening brackets onto the stack
             if (ch == '(' || ch == '{' || ch == '[') {
                 st.push(ch);
             } else {
-                // Closing bracket with no matching opener
                 if (st.empty()) {
                     return false;
                 }
