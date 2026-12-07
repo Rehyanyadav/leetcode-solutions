@@ -23,8 +23,6 @@ public:
                 st.pop();
             }
         }
-
-        // Valid only if no unclosed opening brackets remain
         return st.empty();
     }
 };
