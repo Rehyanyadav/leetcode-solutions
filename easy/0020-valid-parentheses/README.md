@@ -58,7 +58,7 @@ C++
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
 **Memory:** 8.8 MB (beats 71.36%)  
-**Submitted:** 2026-12-07T07:42:25.436Z  
+**Submitted:** 2026-12-07T07:42:33.811Z  
 
 ```cpp
 class Solution {
@@ -86,8 +86,6 @@ public:
                 st.pop();
             }
         }
-
-        // Valid only if no unclosed opening brackets remain
         return st.empty();
     }
 };
