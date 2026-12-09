@@ -51,9 +51,9 @@ minStack.getMin(); // return -2
 ## Solution
 
 **Language:** C++  
-**Runtime:** 269 ms (beats 8.56%)  
-**Memory:** 151.2 MB (beats 57.73%)  
-**Submitted:** 2026-12-09T08:06:34.582Z  
+**Runtime:** 227 ms (beats 19.41%)  
+**Memory:** 151 MB (beats 83.06%)  
+**Submitted:** 2026-12-09T08:06:42.219Z  
 
 ```cpp
 class MinStack {
