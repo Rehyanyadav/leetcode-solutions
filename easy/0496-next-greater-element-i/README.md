@@ -55,9 +55,9 @@ Explanation: The next greater element for each value of nums1 is as follows:
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 12.8 MB (beats 31.72%)  
-**Submitted:** 2026-12-10T09:14:54.027Z  
+**Runtime:** 3 ms (beats 30.08%)  
+**Memory:** 12.8 MB (beats 50.84%)  
+**Submitted:** 2026-12-10T09:15:01.072Z  
 
 ```cpp
 class Solution {
