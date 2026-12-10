@@ -56,8 +56,8 @@ Explanation: The next greater element for each value of nums1 is as follows:
 
 **Language:** C++  
 **Runtime:** 3 ms (beats 30.08%)  
-**Memory:** 12.8 MB (beats 50.84%)  
-**Submitted:** 2026-12-10T09:15:01.072Z  
+**Memory:** 12.8 MB (beats 31.72%)  
+**Submitted:** 2026-12-10T09:16:56.517Z  
 
 ```cpp
 class Solution {
