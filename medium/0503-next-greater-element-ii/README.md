@@ -41,9 +41,9 @@ Output: [2,3,4,-1,4]
 ## Solution
 
 **Language:** C++  
-**Runtime:** 3 ms (beats 86.76%)  
+**Runtime:** 4 ms (beats 71.64%)  
 **Memory:** 28.5 MB (beats 46.65%)  
-**Submitted:** 2026-12-11T06:22:27.985Z  
+**Submitted:** 2026-12-11T06:22:33.405Z  
 
 ```cpp
 class Solution {
