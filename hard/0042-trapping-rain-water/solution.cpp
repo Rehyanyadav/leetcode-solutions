@@ -13,7 +13,7 @@ public:
 
         while (left <= right) {
             if (height[left] <= height[right]) {
-                // Right side has at least height[right] >= height[left], so leftMax governs water
+
                 if (height[left] >= leftMax) {
                     leftMax = height[left];
                 } else {
@@ -21,7 +21,7 @@ public:
                 }
                 left++;
             } else {
-                // Left side has height[left] > height[right], so rightMax governs water
+
                 if (height[right] >= rightMax) {
                     rightMax = height[right];
                 } else {
