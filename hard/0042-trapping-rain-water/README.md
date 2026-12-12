@@ -38,9 +38,9 @@ Output: 9
 ## Solution
 
 **Language:** C++  
-**Runtime:** 1 ms (beats 41.13%)  
-**Memory:** 25.8 MB (beats 88.29%)  
-**Submitted:** 2026-12-12T05:35:00.840Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 25.5 MB (beats 99.89%)  
+**Submitted:** 2026-12-12T05:35:15.542Z  
 
 ```cpp
 class Solution {
@@ -58,7 +58,7 @@ public:
 
         while (left <= right) {
             if (height[left] <= height[right]) {
-                // Right side has at least height[right] >= height[left], so leftMax governs water
+
                 if (height[left] >= leftMax) {
                     leftMax = height[left];
                 } else {
@@ -66,7 +66,7 @@ public:
                 }
                 left++;
             } else {
-                // Left side has height[left] > height[right], so rightMax governs water
+
                 if (height[right] >= rightMax) {
                     rightMax = height[right];
                 } else {
