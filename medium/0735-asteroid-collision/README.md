@@ -61,9 +61,9 @@ Explanation: The asteroid -6 makes the asteroid 3 and 5 explode, and then contin
 ## Solution
 
 **Language:** C++  
-**Runtime:** 1 ms (beats 60.34%)  
-**Memory:** 21.5 MB (beats 77.43%)  
-**Submitted:** 2026-12-14T04:27:02.130Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 21.4 MB (beats 88.90%)  
+**Submitted:** 2026-12-14T04:27:57.993Z  
 
 ```cpp
 class Solution {
