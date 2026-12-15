@@ -68,9 +68,9 @@ Explanation: The sum of all subarray ranges of nums is 59.
 ## Solution
 
 **Language:** C++  
-**Runtime:** 4 ms (beats 69.91%)  
-**Memory:** 15.9 MB (beats 28.32%)  
-**Submitted:** 2026-12-15T03:46:35.938Z  
+**Runtime:** 7 ms (beats 38.88%)  
+**Memory:** 15.8 MB (beats 38.97%)  
+**Submitted:** 2026-12-15T03:46:51.658Z  
 
 ```cpp
 class Solution {
@@ -80,7 +80,7 @@ private:
         vector<int> pse(n, -1), nse(n, n);
         stack<int> st;
 
-        // Previous strictly smaller element index (left to right)
+
         for (int i = 0; i < n; i++) {
             while (!st.empty() && nums[st.top()] >= nums[i]) {
                 st.pop();
@@ -91,7 +91,7 @@ private:
 
         while (!st.empty()) st.pop();
 
-        // Next smaller-or-equal element index (right to left)
+
         for (int i = n - 1; i >= 0; i--) {
             while (!st.empty() && nums[st.top()] > nums[i]) {
                 st.pop();
@@ -113,8 +113,6 @@ private:
         int n = static_cast<int>(nums.size());
         vector<int> pge(n, -1), nge(n, n);
         stack<int> st;
-
-        // Previous strictly greater element index (left to right)
         for (int i = 0; i < n; i++) {
             while (!st.empty() && nums[st.top()] <= nums[i]) {
                 st.pop();
@@ -124,8 +122,6 @@ private:
         }
 
         while (!st.empty()) st.pop();
-
-        // Next greater-or-equal element index (right to left)
         for (int i = n - 1; i >= 0; i--) {
             while (!st.empty() && nums[st.top()] < nums[i]) {
                 st.pop();
