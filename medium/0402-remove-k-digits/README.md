@@ -48,9 +48,9 @@ Explanation: Remove all the digits from the number and it is left with nothing w
 ## Solution
 
 **Language:** C++  
-**Runtime:** 3 ms (beats 79.58%)  
-**Memory:** 11 MB (beats 88.96%)  
-**Submitted:** 2026-12-16T13:58:30.670Z  
+**Runtime:** 1 ms (beats 99.62%)  
+**Memory:** 10.7 MB (beats 97.00%)  
+**Submitted:** 2026-12-16T13:58:43.266Z  
 
 ```cpp
 class Solution {
