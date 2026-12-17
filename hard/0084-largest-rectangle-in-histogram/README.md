@@ -36,9 +36,9 @@ Input:vector<int> heights = {2, 4};Output: 4
 ## Solution
 
 **Language:** C++  
-**Runtime:** 15 ms (beats 95.14%)  
-**Memory:** 79.4 MB (beats 93.22%)  
-**Submitted:** 2026-12-17T04:06:39.720Z  
+**Runtime:** 16 ms (beats 93.17%)  
+**Memory:** 79.2 MB (beats 95.56%)  
+**Submitted:** 2026-12-17T04:07:08.861Z  
 
 ```cpp
 class Solution {
