@@ -36,37 +36,28 @@ Input:vector<int> heights = {2, 4};Output: 4
 ## Solution
 
 **Language:** C++  
-**Runtime:** 16 ms (beats 93.17%)  
-**Memory:** 79.2 MB (beats 95.56%)  
-**Submitted:** 2026-12-17T04:07:08.861Z  
+**Runtime:** 11 ms (beats 96.78%)  
+**Memory:** 83.3 MB (beats 45.09%)  
+**Submitted:** 2026-12-17T05:46:56.526Z  
 
 ```cpp
 class Solution {
 public:
     int largestRectangleArea(vector<int>& heights) {
-        int n = static_cast<int>(heights.size());
-        stack<int> st; // Stores indices in increasing order of bar height
-        int maxArea = 0;
-
-        // Iterate up to n; i == n acts as a height-0 sentinel to flush remaining bars
+ int n = heights.size();
+        vector<int> stack;
+        int best = 0;
         for (int i = 0; i <= n; i++) {
-            int curHeight = (i == n) ? 0 : heights[i];
-
-            while (!st.empty() && heights[st.top()] >= curHeight) {
-                int barHeight = heights[st.top()];
-                st.pop();
-
-                int leftBoundary = st.empty() ? -1 : st.top();
-                int rightBoundary = i;
-                int width = rightBoundary - leftBoundary - 1;
-
-                maxArea = max(maxArea, barHeight * width);
+            int cur = i == n ? 0 : heights[i];
+            while (!stack.empty() && cur < heights[stack.back()]) {
+                int h = heights[stack.back()];
+                stack.pop_back();
+                int width = stack.empty() ? i : i - stack.back() - 1;
+                best = max(best, h * width);
             }
-
-            st.push(i);
+            stack.push_back(i);
         }
-
-        return maxArea;
+        return best;
     }
 };
 ```
