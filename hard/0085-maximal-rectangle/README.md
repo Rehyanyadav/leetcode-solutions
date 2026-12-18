@@ -47,9 +47,9 @@ Output: 1
 ## Solution
 
 **Language:** C++  
-**Runtime:** 9 ms (beats 45.74%)  
-**Memory:** 18.7 MB (beats 83.98%)  
-**Submitted:** 2026-12-18T04:32:47.546Z  
+**Runtime:** 6 ms (beats 87.99%)  
+**Memory:** 19 MB (beats 71.78%)  
+**Submitted:** 2026-12-18T04:33:20.843Z  
 
 ```cpp
 class Solution {
@@ -92,6 +92,7 @@ public:
         return maxArea;
     }
 };
+
 
 ```
 
