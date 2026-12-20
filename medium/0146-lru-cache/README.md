@@ -51,9 +51,9 @@ lRUCache.get(4);    // return 4
 ## Solution
 
 **Language:** C++  
-**Runtime:** 33 ms (beats 85.07%)  
-**Memory:** 48 MB (beats 45.57%)  
-**Submitted:** 2026-12-20T04:53:16.038Z  
+**Runtime:** 42 ms (beats 45.20%)  
+**Memory:** 47.9 MB (beats 60.08%)  
+**Submitted:** 2026-12-20T04:53:24.381Z  
 
 ```cpp
 class LRUCache {
