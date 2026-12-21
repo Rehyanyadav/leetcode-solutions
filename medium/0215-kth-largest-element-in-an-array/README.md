@@ -40,9 +40,9 @@ Output: 4
 ## Solution
 
 **Language:** C++  
-**Runtime:** 38 ms (beats 61.04%)  
-**Memory:** 72.4 MB (beats 58.45%)  
-**Submitted:** 2026-12-21T06:49:14.515Z  
+**Runtime:** 39 ms (beats 54.79%)  
+**Memory:** 72.3 MB (beats 65.96%)  
+**Submitted:** 2026-12-21T06:49:47.487Z  
 
 ```cpp
 
