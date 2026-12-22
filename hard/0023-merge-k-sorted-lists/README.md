@@ -56,9 +56,9 @@ Output: []
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms (beats 100.00%)  
+**Runtime:** 1 ms (beats 96.81%)  
 **Memory:** 18.3 MB (beats 62.44%)  
-**Submitted:** 2026-12-22T16:47:01.615Z  
+**Submitted:** 2026-12-22T16:47:11.754Z  
 
 ```cpp
 /**
