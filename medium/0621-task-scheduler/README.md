@@ -54,8 +54,8 @@ There are only two types of tasks, A and B, which need to be separated by 3 inte
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 38.1 MB (beats 93.65%)  
-**Submitted:** 2026-12-23T12:31:45.424Z  
+**Memory:** 38.2 MB (beats 70.64%)  
+**Submitted:** 2026-12-23T12:31:58.642Z  
 
 ```cpp
 class Solution {
