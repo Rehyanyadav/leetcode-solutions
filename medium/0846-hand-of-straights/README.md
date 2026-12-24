@@ -45,9 +45,9 @@ Explanation: Alice's hand can not be rearranged into groups of 4.
 ## Solution
 
 **Language:** C++  
-**Runtime:** 26 ms (beats 92.46%)  
+**Runtime:** 30 ms (beats 89.30%)  
 **Memory:** 31.1 MB (beats 78.90%)  
-**Submitted:** 2026-12-24T05:52:39.717Z  
+**Submitted:** 2026-12-24T05:53:33.390Z  
 
 ```cpp
 class Solution {
