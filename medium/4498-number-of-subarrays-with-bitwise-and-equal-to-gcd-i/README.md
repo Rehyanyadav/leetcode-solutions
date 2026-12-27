@@ -74,9 +74,9 @@ Since all elements are equal, every subarray has bitwise AND and GCD equal to 4.
 ## Solution
 
 **Language:** C++  
-**Runtime:** 1128 ms (beats 70.00%)  
-**Memory:** 421.1 MB (beats 30.00%)  
-**Submitted:** 2026-12-27T02:39:38.547Z  
+**Runtime:** 1138 ms (beats 70.00%)  
+**Memory:** 421.4 MB (beats 30.00%)  
+**Submitted:** 2026-12-27T02:39:43.119Z  
 
 ```cpp
 class Solution {
