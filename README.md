@@ -3,10 +3,10 @@
   <h2>LeetCode Solutions</h2>
   <p>Automated with <a href="https://chromewebstore.google.com/detail/lfichjfhhjffkefegggfocoaamejdlpm"><strong>LeetCommit</strong></a> &bull; Synchronized directly to GitHub</p>
   <p>
-    <img src="https://img.shields.io/badge/Total%20Solved-241-brightgreen?style=flat-square&logo=leetcode" alt="Total Solved" />
+    <img src="https://img.shields.io/badge/Total%20Solved-242-brightgreen?style=flat-square&logo=leetcode" alt="Total Solved" />
     <img src="https://img.shields.io/badge/Streak-2%20Days-orange?style=flat-square&logo=flame" alt="Streak" />
     <img src="https://img.shields.io/badge/Easy-88-60B5A6?style=flat-square" alt="Easy" />
-    <img src="https://img.shields.io/badge/Medium-127-FFB800?style=flat-square" alt="Medium" />
+    <img src="https://img.shields.io/badge/Medium-128-FFB800?style=flat-square" alt="Medium" />
     <img src="https://img.shields.io/badge/Hard-26-FF2D55?style=flat-square" alt="Hard" />
   </p>
 </div>
@@ -17,9 +17,9 @@
 
 | Metric | Count |
 | :--- | :--- |
-| **Total Solved** | 241 |
+| **Total Solved** | 242 |
 | **🟢 Easy** | 88 |
-| **🟡 Medium** | 127 |
+| **🟡 Medium** | 128 |
 | **🔴 Hard** | 26 |
 | **🔥 Current Streak** | 2 days |
 | **🕒 Last Synced** | 12/27/2026 |
@@ -28,7 +28,7 @@
 
 | Language | Solutions |
 | :--- | :--- |
-| **C++** | 240 |
+| **C++** | 241 |
 | **unknown** | 1 |
 
 ---
