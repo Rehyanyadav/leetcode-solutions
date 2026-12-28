@@ -12,19 +12,24 @@
 class Solution {
 public:
     vector<int> inorderTraversal(TreeNode* root) {
+        //created vector that will store the answer
         vector<int> ans;
+        // created the stack 
         stack<TreeNode*> st;
+        // set the current to root
         TreeNode* curr = root;
-
+  // go to leftmost of the tree 
         while(curr != nullptr || !st.empty()){
             while(curr != nullptr){
                 st.push(curr);
                 curr = curr->left;
 
             }
+            // visit the node root 
             curr = st.top();
             st.pop();
             ans.push_back(curr->val);
+            // explore right subtree 
             curr = curr-> right;
 
         }
