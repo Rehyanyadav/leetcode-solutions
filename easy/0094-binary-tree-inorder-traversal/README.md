@@ -51,8 +51,8 @@ Given the `root` of a binary tree, return *the inorder traversal of its nodes' v
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 10.9 MB (beats 51.43%)  
-**Submitted:** 2026-12-28T08:25:41.320Z  
+**Memory:** 10.8 MB (beats 51.43%)  
+**Submitted:** 2026-12-28T08:27:17.027Z  
 
 ```cpp
 /**
@@ -69,19 +69,24 @@ Given the `root` of a binary tree, return *the inorder traversal of its nodes' v
 class Solution {
 public:
     vector<int> inorderTraversal(TreeNode* root) {
+        //created vector that will store the answer
         vector<int> ans;
+        // created the stack 
         stack<TreeNode*> st;
+        // set the current to root
         TreeNode* curr = root;
-
+  // go to leftmost of the tree 
         while(curr != nullptr || !st.empty()){
             while(curr != nullptr){
                 st.push(curr);
                 curr = curr->left;
 
             }
+            // visit the node root 
             curr = st.top();
             st.pop();
             ans.push_back(curr->val);
+            // explore right subtree 
             curr = curr-> right;
 
         }
