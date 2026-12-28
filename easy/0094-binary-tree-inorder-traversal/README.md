@@ -51,8 +51,8 @@ Given the `root` of a binary tree, return *the inorder traversal of its nodes' v
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 10.8 MB (beats 75.27%)  
-**Submitted:** 2026-12-28T08:27:23.378Z  
+**Memory:** 10.9 MB (beats 23.81%)  
+**Submitted:** 2026-12-28T08:31:32.608Z  
 
 ```cpp
 /**
